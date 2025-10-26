@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 4rem;
+}
+h1 {
+  font-size: 40px;
+  line-height: 4rem;
+}
+.container {
+  height: 40vw;
+  width: 21vw;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  border: 1px solid black;
+  border-radius: 1.2rem;
+  padding-top: 20px;
+  box-shadow: 2px 3px 10px;
+}
+input[type="text"] {
+  height: 36px;
+  width: 100%;
+  border: none;
+  text-align: right;
+  font-size: 36px;
+}
+.buttons {
+  /* border: 1px solid black; */
+  height: 81.2%;
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 12px;
+}
+input {
+  padding: 8px;
+}
+input::placeholder {
+  padding: 8px;
+  color: black;
+}
+div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+button {
+  cursor: pointer;  
+  width: 4rem;
+  height: 57px;
+  border-radius: 1rem;
+  border: none;
+  font-size: 22px;
+  background-color: transparent;
+  font-weight: 100;
+}
+.red {
+  color: #e2656c;
+  font-weight: 900;
+  font-size: 24px;
+}
+.green {
+  color: #48ecd6;
+  font-weight: 700;
+}
+.blue {
+  border-radius: 1rem;
+  background-color: #48ecd6;
+}
